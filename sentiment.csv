@@ -1,0 +1,17 @@
+text,sentiment
+I love this product,positive
+This is amazing,positive
+The movie was excellent,positive
+I am very happy,positive
+The food is delicious,positive
+This is a wonderful experience,positive
+I really like this,positive
+The service was great,positive
+I hate this product,negative
+This is very bad,negative
+The movie was boring,negative
+I am very disappointed,negative
+The food is terrible,negative
+This is a horrible experience,negative
+I really dislike this,negative
+The service was poor,negative
